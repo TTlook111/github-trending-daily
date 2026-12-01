@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-11-30 · A Frozen Leaderboard: Same Ten, Three Kinds of Days](./2026/11/2026-11-30.md)
+### 👉 [2026-12-01 · A Broad Rebound: The Bar Rises, Two New Faces Squeeze In](./2026/12/2026-12-01.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-11-30 |
-| 🧩 **Theme** | A Frozen Leaderboard: Same Ten, Three Kinds of Days |
+| 📅 **Date** | 2026-12-01 |
+| 🧩 **Theme** | A Broad Rebound: The Bar Rises, Two New Faces Squeeze In |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Skills & Infrastructure · Gates & Rule Tracking · Local-First Tools |
+| 🗺️ **Coverage** | Agent Skills & Infrastructure · Model Training & Design Workflows · Local-First Tools |
 
 <a id="inside"></a>
 
@@ -89,6 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
+| December 2026 | 1 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
