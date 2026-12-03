@@ -23,12 +23,12 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-02 · The Diagram Tool Jumps to Third: Three Busy, Three Still](./2026/12/2026-12-02.md)
+### 👉 [2026-12-03 · The Bar Slips to 463: The Community Is Locking the Tools Down](./2026/12/2026-12-03.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-02 |
-| 🧩 **Theme** | The Diagram Tool Jumps to Third: Three Busy, Three Still |
+| 📅 **Date** | 2026-12-03 |
+| 🧩 **Theme** | The Bar Slips to 463: The Community Is Locking the Tools Down |
 | 📦 **Projects** | 10 |
 | 🗺️ **Coverage** | Agent Skills & Infrastructure · Creative & Design Workflows · Model Training Tutorials |
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 2 | [Enter →](./2026/12/) |
+| December 2026 | 3 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
