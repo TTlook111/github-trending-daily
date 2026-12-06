@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-05 · Weekend Reset: Ten New Faces, Orca Leads](./2026/12/2026-12-05.md)
+### 👉 [2026-12-06 · Sunday Reshuffle: Orca Leads, Design Guidelines Gain Ground](./2026/12/2026-12-06.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-05 |
-| 🧩 **Theme** | Weekend Reset: Ten New Faces, Orca Leads |
+| 📅 **Date** | 2026-12-06 |
+| 🧩 **Theme** | Sunday Reshuffle: Orca Leads, Design Guidelines Gain Ground |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Workbenches & Skills · Local AI & Voice · Developer Infrastructure |
+| 🗺️ **Coverage** | Agent Workbenches & Skills · Design Guidelines & Generative UI · Local AI & Voice |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 5 | [Enter →](./2026/12/) |
+| December 2026 | 6 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
