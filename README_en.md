@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-07 · Monday Reshuffle: Agent Workspaces Lead, Local Inference Specializes](./2026/12/2026-12-07.md)
+### 👉 [2026-12-08 · Running Models Locally: Strata Leads, Magnitude Joins the Picks](./2026/12/2026-12-08.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-07 |
-| 🧩 **Theme** | Monday Reshuffle: Agent Workspaces Lead, Local Inference Specializes |
+| 📅 **Date** | 2026-12-08 |
+| 🧩 **Theme** | Running Models Locally: Strata Leads, Magnitude Joins the Picks |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Workspaces & Debugging · Generative UI · Local Model Inference & Training |
+| 🗺️ **Coverage** | Local Model Inference · Generative UI · Agent Workspaces & Collaboration |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 7 | [Enter →](./2026/12/) |
+| December 2026 | 8 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
