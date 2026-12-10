@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-09 · Running Models with Limited VRAM: Magnitude and Basalt](./2026/12/2026-12-09.md)
+### 👉 [2026-12-10 · How to Review Code Changes from Multiple Agents](./2026/12/2026-12-10.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-09 |
-| 🧩 **Theme** | Running Models with Limited VRAM: Magnitude and Basalt |
+| 📅 **Date** | 2026-12-10 |
+| 🧩 **Theme** | How to Review Code Changes from Multiple Agents |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Local Model Inference · Agents & Generative UI · Desktop Clients |
+| 🗺️ **Coverage** | Multi-Agent Coordination · Memory & Handoffs · Local AI |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 9 | [Enter →](./2026/12/) |
+| December 2026 | 10 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
