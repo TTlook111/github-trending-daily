@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-10 · How to Review Code Changes from Multiple Agents](./2026/12/2026-12-10.md)
+### 👉 [2026-12-11 · What Should Agents Keep in Context, and What Should They Look Up?](./2026/12/2026-12-11.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-10 |
-| 🧩 **Theme** | How to Review Code Changes from Multiple Agents |
+| 📅 **Date** | 2026-12-11 |
+| 🧩 **Theme** | What Should Agents Keep in Context, and What Should They Look Up? |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Multi-Agent Coordination · Memory & Handoffs · Local AI |
+| 🗺️ **Coverage** | Agent Context · Cross-device Development · Local Tools |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 10 | [Enter →](./2026/12/) |
+| December 2026 | 11 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
