@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-11 · What Should Agents Keep in Context, and What Should They Look Up?](./2026/12/2026-12-11.md)
+### 👉 [2026-12-12 · Where Do Agents Get Stuck Between Request and Verification?](./2026/12/2026-12-12.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-11 |
-| 🧩 **Theme** | What Should Agents Keep in Context, and What Should They Look Up? |
+| 📅 **Date** | 2026-12-12 |
+| 🧩 **Theme** | Where Do Agents Get Stuck Between Request and Verification? |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Context · Cross-device Development · Local Tools |
+| 🗺️ **Coverage** | Agent Workspaces · Local Inference · Engineering Verification |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 11 | [Enter →](./2026/12/) |
+| December 2026 | 12 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
