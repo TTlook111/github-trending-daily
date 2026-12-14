@@ -1,132 +1,54 @@
 <a id="top"></a>
 
-<p align="center">
-  <img src="./assets/readme-cover.webp" width="100%" alt="An open-source reading room: books, code windows and an observatory connecting projects and ideas" />
-</p>
+# GitHub Trending Daily
 
-<h1 align="center">GitHub Trending Daily</h1>
-<p align="center"><strong>From trending repositories to ideas worth building on.</strong><br>10 projects per issue · In-depth Chinese breakdowns · A browsable archive</p>
+**Ten open-source projects a day, with a clear look at why they’re worth your time.**
 
-<p align="center">
-  <a href="./README.md">中文</a> · <strong>English</strong><br><br>
-  <a href="#latest">Latest report</a> ·
-  <a href="#archive">Browse the archive</a> ·
-  <a href="#inside">Inside a report</a>
-</p>
+[**Read the latest issue →**](#latest) · [Archive](#archive) · [中文](./README.md)
 
-<p align="center"><a href="./LICENSE">MIT License</a> · Human + AI collaboration · Reports are written in Chinese</p>
-
----
+![A cobalt branch line on graph paper leads into index cards, with one yellow dot marking a selected project.](./assets/readme-signal.webp)
 
 <a id="latest"></a>
 
-## 📌 Latest Report
+## Latest Issue
 
-<!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-14 · Can You Still Edit the Work After Delivery?](./2026/12/2026-12-14.md)
+<!-- Daily maintenance: update the link, date, theme, project count, and coverage in both READMEs. -->
+### [Can You Still Edit the Work After Delivery? →](./2026/12/2026-12-14.md)
 
-| | |
-| --- | --- |
-| 📅 **Date** | 2026-12-14 |
-| 🧩 **Theme** | Can You Still Edit the Work After Delivery? |
-| 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Video & Diagrams · Agent Workflows · Interface Engineering |
-
-<a id="inside"></a>
-
-## 📄 What a Report Looks Like
-
-**Start with the day's direction, then explore the projects behind it.** Each issue opens with a trend overview, followed by ten project breakdowns.
-
-| Step | What you get |
-| :--- | :--- |
-| **01 · Understand** | The problem a project solves, its core mechanics and technical stack |
-| **02 · Learn** | Ideas to borrow from product thinking, architecture, engineering and community building |
-| **03 · Explore** | What stands out, why it matters, and a direct link to the original repository |
-
-Each project also includes its language, category, total stars and daily star gain. These figures are snapshots from the report date, not live metrics.
-
-<details>
-<summary><strong>Read an example · September 11, 2026</strong></summary>
-
-The excerpt below is translated from the [original Chinese report](./2026/09/2026-09-11.md). Project descriptions and star counts reflect that archived issue.
-
-> ### #1 ayghri/i-have-adhd ⭐
->
-> | Field | Info |
-> | --- | --- |
-> | 🔗 Link | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) |
-> | ⭐ Stars | 38,285 (+3,882) |
-> | 💻 Language | Python |
-> | 📦 Category | AI Agents / Output Behavior Constraints |
->
-> 📖 What it does
->
-> i-have-adhd is a "behavior-constraint skill" for coding agents with a single goal: **make the agent skip the fluff and get straight to the answer**. It reshapes the agent's output style with 10 concise rules — action first, numbered steps, end with a next step, suppress tangents, no preamble and no "Hope this helps!".
->
-> 💡 Key takeaways
->
-> - **Product thinking**: Precisely targets the biggest pain point of LLM output — low information density, with key information buried in filler. It subtracts instead of adding, improving the experience through "constraints" rather than "capabilities"
-> - **Architecture**: Extremely lightweight — the whole project is essentially 10 rules in a single SKILL.md file, with no complex dependencies and no model training, solving the problem purely through prompt engineering
->
-> 🌟 What stands out
->
-> The biggest lesson here isn't technical but **conceptual**: while everyone is adding capabilities to agents, the most practical skill turns out to be "teaching the agent to say less". 38K stars and a sustained 3,800+ daily gain prove strong demand for it.
-
-Every project follows this structure. 10 projects + the opening trend insight make one complete report.
-
-</details>
-
-### How projects are selected
-
-Start with projects gaining **at least 300 stars that day**. If fewer than ten qualify, lower the threshold and fill the remaining places by daily star gain. The final ten are ordered by that same metric. See the [maintenance guide](./CLAUDE.md) for the full editorial format.
+`2026-12-14` · **10 projects** · Video & Diagrams / Agent Workflows / Interface Engineering
 
 <a id="archive"></a>
 
-## 📅 Past Reports
+## Archive
 
-Organized by `year/month`, all preserved for browsing.
+| Month | Issues |
+| :--- | ---: |
+| [December 2026](./2026/12/) | 14 |
+| [November 2026](./2026/11/) | 30 |
+| [October 2026](./2026/10/) | 30 |
+| [September 2026](./2026/09/) | 29 |
+| [August 2026](./2026/08/) | 16 |
 
-| Month | Issues | Browse |
-| --- | --- | --- |
-| December 2026 | 14 | [Enter →](./2026/12/) |
-| November 2026 | 30 | [Enter →](./2026/11/) |
-| October 2026 | 30 | [Enter →](./2026/10/) |
-| September 2026 | 29 | [Enter →](./2026/09/) |
-| August 2026 | 16 | [Enter →](./2026/08/) |
+Issues are filed as `year/month/YYYY-MM-DD.md`. Missing dates mean no issue was published that day; past issues stay as written.
 
-> Report files are named `YYYY-MM-DD.md`. A missing date means no report was produced that day; historical reports are never edited or removed.
+<a id="inside"></a>
+
+## Inside Each Issue
+
+1. **The trend:** what ties a few of the day’s picks together.
+2. **The projects:** what they solve, how they work, and their repository links, languages and star counts.
+3. **The takeaway:** one or two ideas you can try in your own work.
+
+[Read an archived example: September 11, 2026 →](./2026/09/2026-09-11.md) (in Chinese)
 
 <a id="start"></a>
 
-## 🚀 Quick Start
+## How We Choose
 
-**Read online**: open the latest report above, or pick a month from the archive. No installation or account setup is needed to read the public files.
+We start with [GitHub Trending](https://github.com/trending)’s daily lists, favoring projects with **at least 300 new stars** that day and lowering the threshold only if fewer than ten qualify. We deduplicate across lists and sort the picks by daily star gain. Counts are snapshots, not live totals.
 
-**Read locally**: clone the archive and open any dated Markdown report.
-
-```bash
-git clone https://github.com/TTlook111/github-trending-daily.git
-cd github-trending-daily
-```
-
-> Reports are produced through **human + AI collaboration**. There is no automated Trending collection or report-generation script yet. This English README is a project guide; the reports themselves are in Chinese.
-
-## 📂 Project Structure
-
-```text
-github-trending-daily/
-├── README.md / README_en.md   # Chinese / English project guides
-├── 2026/MM/YYYY-MM-DD.md      # Archived Chinese reports
-├── assets/                   # Local README artwork
-├── CLAUDE.md                 # Editorial rules and daily update checklist
-└── LICENSE                   # MIT
-```
-
-## 📄 Disclaimer
-
-This project is for learning and information sharing. Featured projects belong to their respective authors. GitHub is a trademark of [GitHub, Inc.](https://github.com); this project is not affiliated with GitHub.
+**Curated with human and AI collaboration. Reports are written in Chinese.** Read here on GitHub or clone the archive and open a dated file. The [maintenance guide](./CLAUDE.md) covers the editorial format and update steps.
 
 ---
 
-<p align="center"><strong>Find something useful? Give the archive a star.</strong><br>Read for the trends. Stay for the ideas.<br><br><a href="#top">Back to top ↑</a></p>
+[MIT License](./LICENSE) · Not affiliated with GitHub · Featured projects belong to their respective authors · [Back to top ↑](#top)
