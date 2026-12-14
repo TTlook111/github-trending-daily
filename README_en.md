@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-13 · Let Agents Read Less and Change Less, Without Skipping Checks](./2026/12/2026-12-13.md)
+### 👉 [2026-12-14 · Can You Still Edit the Work After Delivery?](./2026/12/2026-12-14.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-13 |
-| 🧩 **Theme** | Let Agents Read Less and Change Less, Without Skipping Checks |
+| 📅 **Date** | 2026-12-14 |
+| 🧩 **Theme** | Can You Still Edit the Work After Delivery? |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Context · Development Workflows · Cross-Platform Tools |
+| 🗺️ **Coverage** | Video & Diagrams · Agent Workflows · Interface Engineering |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 13 | [Enter →](./2026/12/) |
+| December 2026 | 14 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
