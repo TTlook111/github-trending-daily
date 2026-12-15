@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-14 · Can You Still Edit the Work After Delivery?](./2026/12/2026-12-14.md)
+### 👉 [2026-12-15 · Who Checks the Work After AI Takes Over?](./2026/12/2026-12-15.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-14 |
-| 🧩 **Theme** | Can You Still Edit the Work After Delivery? |
+| 📅 **Date** | 2026-12-15 |
+| 🧩 **Theme** | Who Checks the Work After AI Takes Over? |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Video & Diagrams · Agent Workflows · Interface Engineering |
+| 🗺️ **Coverage** | Coding Agents · Support Workflows · Local Models |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 14 | [Enter →](./2026/12/) |
+| December 2026 | 15 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
