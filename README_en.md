@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-16 · Making Agent Work Reusable and Verifiable](./2026/12/2026-12-16.md)
+### 👉 [2026-12-17 · Leaving Evidence You Can Verify After Agent Work](./2026/12/2026-12-17.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-16 |
-| 🧩 **Theme** | Making Agent Work Reusable and Verifiable |
+| 📅 **Date** | 2026-12-17 |
+| 🧩 **Theme** | Leaving Evidence You Can Verify After Agent Work |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | HTML Video · Coding Agents · Native Clients |
+| 🗺️ **Coverage** | Coding Agents · HTML Video · Debugging and Compatibility |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 16 | [Enter →](./2026/12/) |
+| December 2026 | 17 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
