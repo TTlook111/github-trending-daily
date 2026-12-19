@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-18 · Make Agent Deliverables Editable](./2026/12/2026-12-18.md)
+### 👉 [2026-12-19 · Make Agent Work Visible](./2026/12/2026-12-19.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-18 |
-| 🧩 **Theme** | Make Agent Deliverables Editable |
+| 📅 **Date** | 2026-12-19 |
+| 🧩 **Theme** | Make Agent Work Visible |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Coding Agents · Motion Design · Backend and Debugging |
+| 🗺️ **Coverage** | Agent Collaboration · Frontend and Motion · Engineering Verification |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 18 | [Enter →](./2026/12/) |
+| December 2026 | 19 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
