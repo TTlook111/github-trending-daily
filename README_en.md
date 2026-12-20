@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-19 · Make Agent Work Visible](./2026/12/2026-12-19.md)
+### 👉 [2026-12-20 · Can You Still Edit It After Delivery?](./2026/12/2026-12-20.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-19 |
-| 🧩 **Theme** | Make Agent Work Visible |
+| 📅 **Date** | 2026-12-20 |
+| 🧩 **Theme** | Can You Still Edit It After Delivery? |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Collaboration · Frontend and Motion · Engineering Verification |
+| 🗺️ **Coverage** | Motion Design · Local-first Tools · Agent Engineering |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 19 | [Enter →](./2026/12/) |
+| December 2026 | 20 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
