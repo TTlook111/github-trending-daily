@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-21 · Make Results Easier to Verify](./2026/12/2026-12-21.md)
+### 👉 [2026-12-22 · Show Progress Beyond the Spinner](./2026/12/2026-12-22.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-21 |
-| 🧩 **Theme** | Make Results Easier to Verify |
+| 📅 **Date** | 2026-12-22 |
+| 🧩 **Theme** | Show Progress Beyond the Spinner |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Creative Tools · Agent Engineering · Knowledge Provenance |
+| 🗺️ **Coverage** | Agent Interfaces · Motion Design · Local-first Tools |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 21 | [Enter →](./2026/12/) |
+| December 2026 | 22 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
