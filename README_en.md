@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-23 · Define What Agent Success Means](./2026/12/2026-12-23.md)
+### 👉 [2026-12-24 · Turn Engineering Knowledge into Maintainable Assets](./2026/12/2026-12-24.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-23 |
-| 🧩 **Theme** | Define What Agent Success Means |
+| 📅 **Date** | 2026-12-24 |
+| 🧩 **Theme** | Turn Engineering Knowledge into Maintainable Assets |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Evaluation · Motion Design · Infrastructure |
+| 🗺️ **Coverage** | Agent Engineering · Design Systems · Code Review & Documentation |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 23 | [Enter →](./2026/12/) |
+| December 2026 | 24 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
