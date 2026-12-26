@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-25 · A Fleet for Your Agents, With Boundaries to Match](./2026/12/2026-12-25.md)
+### 👉 [2026-12-26 · Agents in Your Pocket, Interfaces Generated on the Fly](./2026/12/2026-12-26.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-25 |
-| 🧩 **Theme** | A Fleet for Your Agents, With Boundaries to Match |
+| 📅 **Date** | 2026-12-26 |
+| 🧩 **Theme** | Agents in Your Pocket, Interfaces Generated on the Fly |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Orchestration & Remote Control · Sandboxing & Safety Boundaries · Design & Review |
+| 🗺️ **Coverage** | Mobile Agents & Control Planes · Generative UI & Briefings · Sandboxing & Safety Boundaries |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 25 | [Enter →](./2026/12/) |
+| December 2026 | 26 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
