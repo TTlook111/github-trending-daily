@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-26 · Agents in Your Pocket, Interfaces Generated on the Fly](./2026/12/2026-12-26.md)
+### 👉 [2026-12-27 · Generation Meets Guardrails](./2026/12/2026-12-27.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-26 |
-| 🧩 **Theme** | Agents in Your Pocket, Interfaces Generated on the Fly |
+| 📅 **Date** | 2026-12-27 |
+| 🧩 **Theme** | Generation Meets Guardrails |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Mobile Agents & Control Planes · Generative UI & Briefings · Sandboxing & Safety Boundaries |
+| 🗺️ **Coverage** | Generative UI & Game Generation · Agent Evals & Code Review · Digital Archives |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 26 | [Enter →](./2026/12/) |
+| December 2026 | 27 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
