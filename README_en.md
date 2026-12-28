@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="./assets/readme-cover.webp" width="100%" alt="An open-source reading room: books, code windows and an observatory connecting projects and ideas" />
+  <img src="./assets/readme-cover.svg" width="100%" alt="An orange star-line rising across a deep navy chart, for daily trending projects" />
 </p>
 
 <h1 align="center">GitHub Trending Daily</h1>
@@ -15,14 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f5a623" alt="Stars" /></a>
-  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=4a90d9" alt="Forks" /></a>
-  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=2ea44f" alt="Last commit" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f2762e" alt="Stars" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=1b3a5c" alt="Forks" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=54779f" alt="Last commit" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a1626?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><strong>133 issues</strong> · August–December 2026 · 10 projects each · Human + AI collaboration</p>
+<p align="center"><sub><strong>133 issues</strong> &nbsp;·&nbsp; August–December 2026 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
-<p align="center"><a href="./LICENSE">MIT License</a> · Human + AI collaboration · Reports are written in Chinese</p>
 
 ---
 
@@ -33,12 +32,9 @@
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
 ### 👉 [2026-12-28 · Eyes Open, Software Rebuilt](./2026/12/2026-12-28.md)
 
-| | |
-| --- | --- |
-| 📅 **Date** | 2026-12-28 |
-| 🧩 **Theme** | Eyes Open, Software Rebuilt |
-| 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Agent Perception & News Radar · Document Parsing & Optimization · Open-Source Rebuilds & GPU Simulation |
+> 📅 **2026-12-28** &nbsp;·&nbsp; 🧩 **Eyes Open, Software Rebuilt** &nbsp;·&nbsp; 📦 **10 projects**
+>
+> 🗺️ **Coverage**: Agent Perception & News Radar · Document Parsing & Optimization · Open-Source Rebuilds & GPU Simulation
 
 #### 🔥 This Issue's Top 10
 
@@ -104,7 +100,7 @@ Every project follows this structure. 10 projects + the opening trend insight ma
 
 ### How projects are selected
 
-Start with projects gaining **at least 300 stars that day**. If fewer than ten qualify, lower the threshold and fill the remaining places by daily star gain. The final ten are ordered by that same metric. See the [maintenance guide](./CLAUDE.md) for the full editorial format.
+> **Selection rule**: start with projects gaining **at least 300 stars that day**; if fewer than ten qualify, fill by daily gain; ten per issue, ordered by that metric. Full format in the [maintenance guide](./CLAUDE.md).
 
 <a id="archive"></a>
 
@@ -113,7 +109,7 @@ Start with projects gaining **at least 300 stars that day**. If fewer than ten q
 Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
-| --- | --- | --- |
+| --- | :---: | :---: |
 | December 2026 | 28 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |

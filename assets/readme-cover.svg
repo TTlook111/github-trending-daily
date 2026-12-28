@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="800" viewBox="0 0 2400 800" role="img" aria-label="GitHub Trending Daily — an orange star-line rising across a deep navy chart">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04070f"/>
+      <stop offset="0.45" stop-color="#081426"/>
+      <stop offset="1" stop-color="#050b16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#f2762e" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#f2762e" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#f2762e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b84a12"/>
+      <stop offset="0.45" stop-color="#f2762e"/>
+      <stop offset="0.8" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#f2762e" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#2a4a73" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridFine" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#2a4a73" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <g id="spark">
+      <path d="M0 -26 C2.5 -7 7 -2.5 26 0 C7 2.5 2.5 7 0 26 C-2.5 7 -7 2.5 -26 0 C-7 -2.5 -2.5 -7 0 -26 Z" fill="#ffd9ae"/>
+      <circle r="4.5" fill="#fff3e2"/>
+    </g>
+    <g id="plus" stroke="#5b84b8" stroke-opacity="0.5" stroke-width="1.6">
+      <path d="M-7 0H7M0 -7V7"/>
+    </g>
+  </defs>
+
+  <rect width="2400" height="800" fill="url(#bg)"/>
+  <rect width="2400" height="800" fill="url(#gridFine)"/>
+  <rect width="2400" height="800" fill="url(#grid)"/>
+  <rect width="2400" height="800" fill="url(#glow)"/>
+
+  <!-- scattered chart markers -->
+  <use href="#plus" x="240" y="150"/><use href="#plus" x="560" y="110"/>
+  <use href="#plus" x="900" y="200"/><use href="#plus" x="1240" y="120"/>
+  <use href="#plus" x="1620" y="170"/><use href="#plus" x="2050" y="110"/>
+  <use href="#plus" x="420" y="330"/><use href="#plus" x="760" y="300"/>
+  <use href="#plus" x="1980" y="330"/><use href="#plus" x="2230" y="470"/>
+  <use href="#plus" x="300" y="640"/><use href="#plus" x="1080" y="660"/>
+  <use href="#plus" x="1760" y="620"/>
+
+  <!-- faint stars -->
+  <g fill="#cfe2ff">
+    <circle cx="180" cy="240" r="2" opacity="0.5"/><circle cx="680" cy="180" r="1.6" opacity="0.4"/>
+    <circle cx="1020" cy="90" r="2" opacity="0.45"/><circle cx="1420" cy="220" r="1.6" opacity="0.35"/>
+    <circle cx="1880" cy="90" r="2" opacity="0.5"/><circle cx="2180" cy="210" r="1.6" opacity="0.4"/>
+    <circle cx="520" cy="520" r="1.6" opacity="0.3"/><circle cx="1520" cy="560" r="2" opacity="0.3"/>
+    <circle cx="90" cy="430" r="1.6" opacity="0.35"/><circle cx="2310" cy="620" r="2" opacity="0.3"/>
+  </g>
+
+  <!-- rising star-line -->
+  <path d="M120 640 C 420 612, 640 588, 880 540 C 1120 492, 1300 430, 1480 340 C 1640 260, 1780 205, 1900 196 C 2050 185, 2200 235, 2330 300"
+        fill="none" stroke="#f2762e" stroke-opacity="0.45" stroke-width="14" stroke-linecap="round" filter="url(#soft)"/>
+  <path d="M120 640 C 420 612, 640 588, 880 540 C 1120 492, 1300 430, 1480 340 C 1640 260, 1780 205, 1900 196 C 2050 185, 2200 235, 2330 300"
+        fill="none" stroke="url(#line)" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- nodes on the line -->
+  <g fill="#0a1626" stroke="#f59a52" stroke-width="3">
+    <circle cx="700" cy="575" r="8"/>
+    <circle cx="1180" cy="472" r="8"/>
+    <circle cx="1560" cy="300" r="8"/>
+  </g>
+  <use href="#spark" transform="translate(520 600) scale(0.62)"/>
+  <use href="#spark" transform="translate(920 532) scale(0.85)"/>
+  <use href="#spark" transform="translate(1310 424) scale(1.05)"/>
+  <use href="#spark" transform="translate(1900 196) scale(1.5)"/>
+
+  <!-- axis ticks -->
+  <g stroke="#3d6496" stroke-opacity="0.55" stroke-width="2">
+    <path d="M80 40v14M240 40v14M400 40v14M560 40v14M720 40v14M880 40v14M1040 40v14M1200 40v14M1360 40v14M1520 40v14M1680 40v14M1840 40v14M2000 40v14M2160 40v14M2320 40v14"/>
+    <path d="M80 746v14M240 746v14M400 746v14M560 746v14M720 746v14M880 746v14M1040 746v14M1200 746v14M1360 746v14M1520 746v14M1680 746v14M1840 746v14M2000 746v14M2160 746v14M2320 746v14"/>
+  </g>
+
+  <!-- label -->
+  <text x="96" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" letter-spacing="10" fill="#8fb4dd">GITHUB TRENDING · DAILY</text>
+  <text x="96" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" letter-spacing="4" fill="#54779f">10 PROJECTS A DAY, READ IN DEPTH</text>
+  <rect x="98" y="186" width="72" height="4" fill="#f2762e"/>
+</svg>

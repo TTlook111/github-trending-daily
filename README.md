@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="./assets/readme-cover.webp" width="100%" alt="开源阅读室：书页、代码窗口与星空观测台，连接项目与灵感" />
+  <img src="./assets/readme-cover.svg" width="100%" alt="深蓝星图上橙色星线上升，象征每日热门项目" />
 </p>
 
 <h1 align="center">GitHub Trending Daily</h1>
@@ -15,14 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f5a623" alt="Stars" /></a>
-  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=4a90d9" alt="Forks" /></a>
-  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=2ea44f" alt="Last commit" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f2762e" alt="Stars" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=1b3a5c" alt="Forks" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=54779f" alt="Last commit" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a1626?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><strong>133 期日报</strong> · 覆盖 2026 年 8–12 月 · 每期 10 个项目 · 人工 + AI 协作</p>
+<p align="center"><sub><strong>133 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
-<p align="center"><a href="./LICENSE">MIT License</a> · 人工 + AI 协作 · 中文日报</p>
 
 ---
 
@@ -33,12 +32,9 @@
 <!-- 维护提示：每期同步更新中英文 README 的链接，以及下方日期、主题、项目数、覆盖方向四项。 -->
 ### 👉 [2026-12-28 · 开眼与重建](./2026/12/2026-12-28.md)
 
-| | |
-| --- | --- |
-| 📅 **日期** | 2026-12-28 |
-| 🧩 **主题** | 开眼与重建 |
-| 📦 **项目数** | 10 个 |
-| 🗺️ **覆盖方向** | Agent 感知与信息雷达 · 文档解析与优化求解 · 开源重建与 GPU 仿真 |
+> 📅 **2026-12-28** &nbsp;·&nbsp; 🧩 **开眼与重建** &nbsp;·&nbsp; 📦 **10 个项目**
+>
+> 🗺️ **覆盖方向**：Agent 感知与信息雷达 · 文档解析与优化求解 · 开源重建与 GPU 仿真
 
 #### 🔥 本期 Top 10
 
@@ -104,7 +100,7 @@
 
 ### 项目怎么选
 
-优先选择**当日新增 Star ≥ 300** 的项目；不足 10 个时放宽阈值，按当日新增 Star 从高到低补齐。最终每期 10 个项目，也按这一指标排序。完整写作规范见 [维护指南](./CLAUDE.md)。
+> **选品规则**：优先当日新增 Star **≥ 300** 的项目；不足 10 个时放宽阈值，按当日新增从高到低补齐；每期 10 个并按此排序。完整规范见 [维护指南](./CLAUDE.md)。
 
 <a id="archive"></a>
 
@@ -113,7 +109,7 @@
 按 `年/月` 归档，全部保留，随时可翻阅。
 
 | 月份 | 期数 | 浏览 |
-| --- | --- | --- |
+| --- | :---: | :---: |
 | 2026 年 12 月 | 28 篇 | [进入 →](./2026/12/) |
 | 2026 年 11 月 | 30 篇 | [进入 →](./2026/11/) |
 | 2026 年 10 月 | 30 篇 | [进入 →](./2026/10/) |
