@@ -23,14 +23,14 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-27 · Generation Meets Guardrails](./2026/12/2026-12-27.md)
+### 👉 [2026-12-28 · Eyes Open, Software Rebuilt](./2026/12/2026-12-28.md)
 
 | | |
 | --- | --- |
-| 📅 **Date** | 2026-12-27 |
-| 🧩 **Theme** | Generation Meets Guardrails |
+| 📅 **Date** | 2026-12-28 |
+| 🧩 **Theme** | Eyes Open, Software Rebuilt |
 | 📦 **Projects** | 10 |
-| 🗺️ **Coverage** | Generative UI & Game Generation · Agent Evals & Code Review · Digital Archives |
+| 🗺️ **Coverage** | Agent Perception & News Radar · Document Parsing & Optimization · Open-Source Rebuilds & GPU Simulation |
 
 <a id="inside"></a>
 
@@ -89,7 +89,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | --- | --- |
-| December 2026 | 27 | [Enter →](./2026/12/) |
+| December 2026 | 28 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
