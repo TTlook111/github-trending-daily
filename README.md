@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="./assets/readme-cover.svg" width="100%" alt="深蓝星图上橙色星线上升，象征每日热门项目" />
+  <img src="./assets/readme-cover.webp" width="100%" alt="GitHub Trending Daily 开源早报封面" />
 </p>
 
 <h1 align="center">GitHub Trending Daily</h1>
@@ -16,9 +16,9 @@
 
 <p align="center">
   <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f2762e" alt="Stars" /></a>
-  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=1b3a5c" alt="Forks" /></a>
-  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=54779f" alt="Last commit" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a1626?style=flat-square" alt="MIT License" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=1a1a1a" alt="Forks" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
 <p align="center"><sub><strong>133 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
