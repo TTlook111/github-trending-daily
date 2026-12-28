@@ -14,6 +14,14 @@
   <a href="#inside">报告长什么样</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f5a623" alt="Stars" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=4a90d9" alt="Forks" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=2ea44f" alt="Last commit" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License" /></a>
+</p>
+<p align="center"><strong>133 期日报</strong> · 覆盖 2026 年 8–12 月 · 每期 10 个项目 · 人工 + AI 协作</p>
+
 <p align="center"><a href="./LICENSE">MIT License</a> · 人工 + AI 协作 · 中文日报</p>
 
 ---
@@ -31,6 +39,23 @@
 | 🧩 **主题** | 开眼与重建 |
 | 📦 **项目数** | 10 个 |
 | 🗺️ **覆盖方向** | Agent 感知与信息雷达 · 文档解析与优化求解 · 开源重建与 GPU 仿真 |
+
+#### 🔥 本期 Top 10
+
+| # | 项目 | 当日新增 | 方向 |
+| :---: | --- | ---: | --- |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,913** | Agent 感知 / 多平台信息读取 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,579** | 信息聚合 / AI 新闻简报 |
+| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | **+1,529** | 开源替代 / 应用合集 |
+| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+963** | 文档解析 / 数据预处理 |
+| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+770** | 游戏生成 / Agent Skills |
+| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+675** | 内容营销 / Agent Skills |
+| 7 | [google/or-tools](https://github.com/google/or-tools) | **+649** | 优化求解 / 运筹学工具 |
+| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | **+504** | 模型演示 / Skills 与提示词 |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+230** | GPU 仿真 / 机器人与机器学习 |
+| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | **+227** | 浏览器隔离 / Agent 运行环境 |
+
+> 当日新增为 2026-12-28 快照；第 9、10 名按补齐规则入选（详见选品规则）。逐个拆解见[完整日报](./2026/12/2026-12-28.md)。
 
 <a id="inside"></a>
 

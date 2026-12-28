@@ -14,6 +14,14 @@
   <a href="#inside">Inside a report</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/TTlook111/github-trending-daily/stargazers"><img src="https://img.shields.io/github/stars/TTlook111/github-trending-daily?style=flat-square&color=f5a623" alt="Stars" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/network/members"><img src="https://img.shields.io/github/forks/TTlook111/github-trending-daily?style=flat-square&color=4a90d9" alt="Forks" /></a>
+  <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=2ea44f" alt="Last commit" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT License" /></a>
+</p>
+<p align="center"><strong>133 issues</strong> · August–December 2026 · 10 projects each · Human + AI collaboration</p>
+
 <p align="center"><a href="./LICENSE">MIT License</a> · Human + AI collaboration · Reports are written in Chinese</p>
 
 ---
@@ -31,6 +39,23 @@
 | 🧩 **Theme** | Eyes Open, Software Rebuilt |
 | 📦 **Projects** | 10 |
 | 🗺️ **Coverage** | Agent Perception & News Radar · Document Parsing & Optimization · Open-Source Rebuilds & GPU Simulation |
+
+#### 🔥 This Issue's Top 10
+
+| # | Project | Daily gain | Focus |
+| :---: | --- | ---: | --- |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,913** | Agent perception / multi-platform reading |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,579** | Aggregation / AI news briefing |
+| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | **+1,529** | Open-source alternatives / app collection |
+| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+963** | Document parsing / data preprocessing |
+| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+770** | Game generation / Agent Skills |
+| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+675** | Content marketing / Agent Skills |
+| 7 | [google/or-tools](https://github.com/google/or-tools) | **+649** | Optimization / operations research |
+| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | **+504** | Model demos / Skills & prompts |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+230** | GPU simulation / robotics & ML |
+| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | **+227** | Browser isolation / agent runtime |
+
+> Daily gains are the 2026-12-28 snapshot; #9 and #10 entered via the fill-in rule (see selection rules). Full breakdowns in the [complete report](./2026/12/2026-12-28.md) (Chinese).
 
 <a id="inside"></a>
 
