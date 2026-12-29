@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>133 issues</strong> &nbsp;·&nbsp; August–December 2026 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>134 issues</strong> &nbsp;·&nbsp; August–December 2026 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-28 · Eyes Open, Software Rebuilt](./2026/12/2026-12-28.md)
+### 👉 [2026-12-29 · Agents Enter the Real World](./2026/12/2026-12-29.md)
 
-> 📅 **2026-12-28** &nbsp;·&nbsp; 🧩 **Eyes Open, Software Rebuilt** &nbsp;·&nbsp; 📦 **10 projects**
+> 📅 **2026-12-29** &nbsp;·&nbsp; 🧩 **Agents Enter the Real World** &nbsp;·&nbsp; 📦 **10 projects**
 >
-> 🗺️ **Coverage**: Agent Perception & News Radar · Document Parsing & Optimization · Open-Source Rebuilds & GPU Simulation
+> 🗺️ **Coverage**: Agent Perception & News Radar · Red-Team Agents & Cloud Phones · WeChat Client & GPU Simulation
 
 #### 🔥 This Issue's Top 10
 
 | # | Project | Daily gain | Focus |
 | :---: | --- | ---: | --- |
-| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,913** | Agent perception / multi-platform reading |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,579** | Aggregation / AI news briefing |
-| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | **+1,529** | Open-source alternatives / app collection |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+963** | Document parsing / data preprocessing |
-| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+770** | Game generation / Agent Skills |
-| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+675** | Content marketing / Agent Skills |
-| 7 | [google/or-tools](https://github.com/google/or-tools) | **+649** | Optimization / operations research |
-| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | **+504** | Model demos / Skills & prompts |
-| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+230** | GPU simulation / robotics & ML |
-| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | **+227** | Browser isolation / agent runtime |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+2,232** | Agent perception / multi-platform reading |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,853** | Aggregation / AI news briefing |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+1,546** | Security / red-team agent |
+| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+1,492** | Game generation / Agent Skills |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+1,071** | Document parsing / data preprocessing |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | **+920** | Mobile automation / cloud real devices |
+| 7 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+910** | Content marketing / Agent Skills |
+| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+841** | Open-source client / WeChat automation |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+680** | GPU simulation / robotics & ML |
+| 10 | [google/or-tools](https://github.com/google/or-tools) | **+604** | Optimization / operations research |
 
-> Daily gains are the 2026-12-28 snapshot; #9 and #10 entered via the fill-in rule (see selection rules). Full breakdowns in the [complete report](./2026/12/2026-12-28.md) (Chinese).
+> Daily gains are the 2026-12-29 snapshot; all 10 projects gained at least 300 stars. Full breakdowns in the [complete report](./2026/12/2026-12-29.md) (Chinese).
 
 <a id="inside"></a>
 
@@ -110,7 +110,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | :---: | :---: |
-| December 2026 | 28 | [Enter →](./2026/12/) |
+| December 2026 | 29 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |

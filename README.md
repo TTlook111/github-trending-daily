@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>133 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>134 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 最新一期
 
 <!-- 维护提示：每期同步更新中英文 README 的链接，以及下方日期、主题、项目数、覆盖方向四项。 -->
-### 👉 [2026-12-28 · 开眼与重建](./2026/12/2026-12-28.md)
+### 👉 [2026-12-29 · Agent 走进真实世界](./2026/12/2026-12-29.md)
 
-> 📅 **2026-12-28** &nbsp;·&nbsp; 🧩 **开眼与重建** &nbsp;·&nbsp; 📦 **10 个项目**
+> 📅 **2026-12-29** &nbsp;·&nbsp; 🧩 **Agent 走进真实世界** &nbsp;·&nbsp; 📦 **10 个项目**
 >
-> 🗺️ **覆盖方向**：Agent 感知与信息雷达 · 文档解析与优化求解 · 开源重建与 GPU 仿真
+> 🗺️ **覆盖方向**：Agent 感知与信息雷达 · 红队攻防与云端真机 · 微信客户端与 GPU 仿真
 
 #### 🔥 本期 Top 10
 
 | # | 项目 | 当日新增 | 方向 |
 | :---: | --- | ---: | --- |
-| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,913** | Agent 感知 / 多平台信息读取 |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,579** | 信息聚合 / AI 新闻简报 |
-| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | **+1,529** | 开源替代 / 应用合集 |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+963** | 文档解析 / 数据预处理 |
-| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+770** | 游戏生成 / Agent Skills |
-| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+675** | 内容营销 / Agent Skills |
-| 7 | [google/or-tools](https://github.com/google/or-tools) | **+649** | 优化求解 / 运筹学工具 |
-| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | **+504** | 模型演示 / Skills 与提示词 |
-| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+230** | GPU 仿真 / 机器人与机器学习 |
-| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | **+227** | 浏览器隔离 / Agent 运行环境 |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+2,232** | Agent 感知 / 多平台信息读取 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,853** | 信息聚合 / AI 新闻简报 |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+1,546** | 安全攻防 / 红队 Agent |
+| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+1,492** | 游戏生成 / Agent Skills |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+1,071** | 文档解析 / 数据预处理 |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | **+920** | 移动自动化 / 云端真机 |
+| 7 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+910** | 内容营销 / Agent Skills |
+| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+841** | 开源客户端 / 微信自动化 |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+680** | GPU 仿真 / 机器人与机器学习 |
+| 10 | [google/or-tools](https://github.com/google/or-tools) | **+604** | 优化求解 / 运筹学工具 |
 
-> 当日新增为 2026-12-28 快照；第 9、10 名按补齐规则入选（详见选品规则）。逐个拆解见[完整日报](./2026/12/2026-12-28.md)。
+> 当日新增为 2026-12-29 快照；10 个项目全部不少于 300 星。逐个拆解见[完整日报](./2026/12/2026-12-29.md)。
 
 <a id="inside"></a>
 
@@ -110,7 +110,7 @@
 
 | 月份 | 期数 | 浏览 |
 | --- | :---: | :---: |
-| 2026 年 12 月 | 28 篇 | [进入 →](./2026/12/) |
+| 2026 年 12 月 | 29 篇 | [进入 →](./2026/12/) |
 | 2026 年 11 月 | 30 篇 | [进入 →](./2026/11/) |
 | 2026 年 10 月 | 30 篇 | [进入 →](./2026/10/) |
 | 2026 年 9 月 | 29 篇 | [进入 →](./2026/09/) |
