@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>134 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>135 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 最新一期
 
 <!-- 维护提示：每期同步更新中英文 README 的链接，以及下方日期、主题、项目数、覆盖方向四项。 -->
-### 👉 [2026-12-29 · Agent 走进真实世界](./2026/12/2026-12-29.md)
+### 👉 [2026-12-30 · Agent 学规矩](./2026/12/2026-12-30.md)
 
-> 📅 **2026-12-29** &nbsp;·&nbsp; 🧩 **Agent 走进真实世界** &nbsp;·&nbsp; 📦 **10 个项目**
+> 📅 **2026-12-30** &nbsp;·&nbsp; 🧩 **Agent 学规矩** &nbsp;·&nbsp; 📦 **10 个项目**
 >
-> 🗺️ **覆盖方向**：Agent 感知与信息雷达 · 红队攻防与云端真机 · 微信客户端与 GPU 仿真
+> 🗺️ **覆盖方向**：红队攻防与 Agent 感知 · 技能与设计品味 · 记忆与上下文基础设施
 
 #### 🔥 本期 Top 10
 
 | # | 项目 | 当日新增 | 方向 |
 | :---: | --- | ---: | --- |
-| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+2,232** | Agent 感知 / 多平台信息读取 |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,853** | 信息聚合 / AI 新闻简报 |
-| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+1,546** | 安全攻防 / 红队 Agent |
-| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+1,492** | 游戏生成 / Agent Skills |
-| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+1,071** | 文档解析 / 数据预处理 |
-| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | **+920** | 移动自动化 / 云端真机 |
-| 7 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **+910** | 内容营销 / Agent Skills |
-| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+841** | 开源客户端 / 微信自动化 |
-| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | **+680** | GPU 仿真 / 机器人与机器学习 |
-| 10 | [google/or-tools](https://github.com/google/or-tools) | **+604** | 优化求解 / 运筹学工具 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+2,514** | 安全攻防 / 红队 Agent |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+2,028** | 游戏生成 / Agent Skills |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+1,875** | 开源客户端 / 微信自动化 |
+| 4 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,682** | Agent 感知 / 多平台信息读取 |
+| 5 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,223** | 信息聚合 / AI 新闻简报 |
+| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,073** | 工程技能 / Agent Skills |
+| 7 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | **+865** | 开源替代 / 软件重建 |
+| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+528** | 设计品味 / 编码 Agent 技能 |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+365** | 个人 Agent / 记忆与技能沉淀 |
+| 10 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | **+273** | RAG 引擎 / 上下文基础设施 |
 
-> 当日新增为 2026-12-29 快照；10 个项目全部不少于 300 星。逐个拆解见[完整日报](./2026/12/2026-12-29.md)。
+> 当日新增为 2026-12-30 快照；9 个项目不少于 300 星，第 10 名按补齐规则入选。逐个拆解见[完整日报](./2026/12/2026-12-30.md)。
 
 <a id="inside"></a>
 
@@ -110,7 +110,7 @@
 
 | 月份 | 期数 | 浏览 |
 | --- | :---: | :---: |
-| 2026 年 12 月 | 29 篇 | [进入 →](./2026/12/) |
+| 2026 年 12 月 | 30 篇 | [进入 →](./2026/12/) |
 | 2026 年 11 月 | 30 篇 | [进入 →](./2026/11/) |
 | 2026 年 10 月 | 30 篇 | [进入 →](./2026/10/) |
 | 2026 年 9 月 | 29 篇 | [进入 →](./2026/09/) |
