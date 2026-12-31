@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>135 issues</strong> &nbsp;·&nbsp; August–December 2026 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>136 issues</strong> &nbsp;·&nbsp; August–December 2026 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2026-12-30 · Agents Learn the Rules](./2026/12/2026-12-30.md)
+### 👉 [2026-12-31 · Skills Take the Field](./2026/12/2026-12-31.md)
 
-> 📅 **2026-12-30** &nbsp;·&nbsp; 🧩 **Agents Learn the Rules** &nbsp;·&nbsp; 📦 **10 projects**
+> 📅 **2026-12-31** &nbsp;·&nbsp; 🧩 **Skills Take the Field** &nbsp;·&nbsp; 📦 **10 projects**
 >
-> 🗺️ **Coverage**: Red-Team Agents & Agent Perception · Skills & Design Taste · Memory & Context Infrastructure
+> 🗺️ **Coverage**: Plugin Specs & Agent Skills · Design Taste & Marketing Playbooks · Document Parsing & Context Infrastructure
 
 #### 🔥 This Issue's Top 10
 
 | # | Project | Daily gain | Focus |
 | :---: | --- | ---: | --- |
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+2,514** | Security / red-team agent |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+2,028** | Game generation / Agent Skills |
-| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+1,875** | Open-source client / WeChat automation |
-| 4 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,682** | Agent perception / multi-platform reading |
-| 5 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+1,223** | Aggregation / AI news briefing |
-| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,073** | Engineering skills / Agent Skills |
-| 7 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | **+865** | Open-source alternatives / software rebuilt |
-| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+528** | Design taste / coding-agent skills |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+365** | Personal agent / memory & skill building |
-| 10 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | **+273** | RAG engine / context infrastructure |
+| 1 | [cursor/plugins](https://github.com/cursor/plugins) | **+2,574** | Plugin spec / official plugins |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+2,326** | Game generation / Agent Skills |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+2,052** | Security / red-team agent |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,689** | Engineering skills / Agent Skills |
+| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+1,065** | Design taste / coding-agent skills |
+| 6 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+1,024** | Open-source client / WeChat automation (paused) |
+| 7 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | **+635** | RAG engine / context infrastructure |
+| 8 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | **+495** | Speech synthesis / multilingual TTS |
+| 9 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+403** | Document parsing / data ingestion |
+| 10 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | **+313** | Marketing skills / Agent Skills |
 
-> Daily gains are the 2026-12-30 snapshot; 9 projects gained at least 300 stars, with #10 included by the fill-in rule. Full breakdowns in the [complete report](./2026/12/2026-12-30.md) (Chinese).
+> Daily gains are the 2026-12-31 snapshot; all 10 projects gained at least 300 stars, no fill-in needed. Full breakdowns in the [complete report](./2026/12/2026-12-31.md) (Chinese).
 
 <a id="inside"></a>
 
@@ -110,7 +110,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | :---: | :---: |
-| December 2026 | 30 | [Enter →](./2026/12/) |
+| December 2026 | 31 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
 | September 2026 | 29 | [Enter →](./2026/09/) |
