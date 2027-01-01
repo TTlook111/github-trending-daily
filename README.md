@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>136 期日报</strong> &nbsp;·&nbsp; 2026 年 8–12 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>137 期日报</strong> &nbsp;·&nbsp; 2026 年 8 月–2027 年 1 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 最新一期
 
 <!-- 维护提示：每期同步更新中英文 README 的链接，以及下方日期、主题、项目数、覆盖方向四项。 -->
-### 👉 [2026-12-31 · 技能成军](./2026/12/2026-12-31.md)
+### 👉 [2027-01-01 · 感知与边界](./2027/01/2027-01-01.md)
 
-> 📅 **2026-12-31** &nbsp;·&nbsp; 🧩 **技能成军** &nbsp;·&nbsp; 📦 **10 个项目**
+> 📅 **2027-01-01** &nbsp;·&nbsp; 🧩 **感知与边界** &nbsp;·&nbsp; 📦 **10 个项目**
 >
-> 🗺️ **覆盖方向**：插件规范与 Agent 技能 · 设计品味与营销方法论 · 文档解析与上下文基础设施
+> 🗺️ **覆盖方向**：硬件解锁与 Agent 技能 · 网页/文档感知基础设施 · 多模态与安全攻防
 
 #### 🔥 本期 Top 10
 
 | # | 项目 | 当日新增 | 方向 |
 | :---: | --- | ---: | --- |
-| 1 | [cursor/plugins](https://github.com/cursor/plugins) | **+2,574** | 插件规范 / 官方插件集 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+2,326** | 游戏生成 / Agent Skills |
-| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+2,052** | 安全攻防 / 红队 Agent |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,689** | 工程技能 / Agent Skills |
-| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+1,065** | 设计品味 / 编码 Agent 技能 |
-| 6 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | **+1,024** | 开源客户端 / 微信自动化（已暂停） |
-| 7 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | **+635** | RAG 引擎 / 上下文基础设施 |
-| 8 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | **+495** | 语音合成 / 多语言 TTS |
-| 9 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+403** | 文档解析 / 数据摄取 |
-| 10 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | **+313** | 营销技能 / Agent Skills |
+| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | **+1,774** | 硬件解锁 / UEFI 工具 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,489** | 工程技能 / Agent Skills |
+| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+1,260** | 游戏生成 / Agent Skills |
+| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+1,189** | 网页感知 / 数据基础设施 |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+968** | 文档解析 / 数据摄取 |
+| 6 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **+376** | Agent 框架 / 长程任务编排 |
+| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | **+318** | 视频生成 / 创作工具 |
+| 8 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | **+213** | 多模态模型 / 全双工交互 |
+| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | **+207** | 安全攻防 / AI 渗透测试 |
+| 10 | [soxoj/maigret](https://github.com/soxoj/maigret) | **+152** | OSINT / 用户名调查 |
 
-> 当日新增为 2026-12-31 快照；10 个项目均不少于 300 星，无需补齐。逐个拆解见[完整日报](./2026/12/2026-12-31.md)。
+> 当日新增为 2027-01-01 16:00（北京时间）快照；7 个项目不少于 300 星，3 个按规则补齐。逐个拆解见[完整日报](./2027/01/2027-01-01.md)。
 
 <a id="inside"></a>
 
@@ -110,6 +110,7 @@
 
 | 月份 | 期数 | 浏览 |
 | --- | :---: | :---: |
+| 2027 年 1 月 | 1 篇 | [进入 →](./2027/01/) |
 | 2026 年 12 月 | 31 篇 | [进入 →](./2026/12/) |
 | 2026 年 11 月 | 30 篇 | [进入 →](./2026/11/) |
 | 2026 年 10 月 | 30 篇 | [进入 →](./2026/10/) |
@@ -138,7 +139,7 @@ cd github-trending-daily
 ```text
 github-trending-daily/
 ├── README.md / README_en.md   # 中英文项目说明
-├── 2026/MM/YYYY-MM-DD.md      # 中文日报归档
+├── YYYY/MM/YYYY-MM-DD.md      # 中文日报归档（2026/08 起，含 2027/01）
 ├── assets/                   # README 本地插图
 ├── CLAUDE.md                  # 写作规范与每日更新清单
 └── LICENSE                    # MIT
