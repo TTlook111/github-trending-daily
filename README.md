@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>137 期日报</strong> &nbsp;·&nbsp; 2026 年 8 月–2027 年 1 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>138 期日报</strong> &nbsp;·&nbsp; 2026 年 8 月–2027 年 1 月 &nbsp;·&nbsp; 每期 10 个项目 &nbsp;·&nbsp; 人工 + AI 协作 &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 最新一期
 
 <!-- 维护提示：每期同步更新中英文 README 的链接，以及下方日期、主题、项目数、覆盖方向四项。 -->
-### 👉 [2027-01-01 · 感知与边界](./2027/01/2027-01-01.md)
+### 👉 [2027-01-02 · 地基与舰队](./2027/01/2027-01-02.md)
 
-> 📅 **2027-01-01** &nbsp;·&nbsp; 🧩 **感知与边界** &nbsp;·&nbsp; 📦 **10 个项目**
+> 📅 **2027-01-02** &nbsp;·&nbsp; 🧩 **地基与舰队** &nbsp;·&nbsp; 📦 **10 个项目**
 >
-> 🗺️ **覆盖方向**：硬件解锁与 Agent 技能 · 网页/文档感知基础设施 · 多模态与安全攻防
+> 🗺️ **覆盖方向**：Agent 原生语言与技能 · 感知/文档基础设施 · 安全攻防与桌面外壳
 
 #### 🔥 本期 Top 10
 
 | # | 项目 | 当日新增 | 方向 |
 | :---: | --- | ---: | --- |
-| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | **+1,774** | 硬件解锁 / UEFI 工具 |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,489** | 工程技能 / Agent Skills |
-| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+1,260** | 游戏生成 / Agent Skills |
-| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+1,189** | 网页感知 / 数据基础设施 |
-| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+968** | 文档解析 / 数据摄取 |
-| 6 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **+376** | Agent 框架 / 长程任务编排 |
-| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | **+318** | 视频生成 / 创作工具 |
-| 8 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | **+213** | 多模态模型 / 全双工交互 |
-| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | **+207** | 安全攻防 / AI 渗透测试 |
-| 10 | [soxoj/maigret](https://github.com/soxoj/maigret) | **+152** | OSINT / 用户名调查 |
+| 1 | [anomalyco/blood](https://github.com/anomalyco/blood) | **+1,571** | 编程语言 / Agent 原生工具链 |
+| 2 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | **+1,564** | 硬件解锁 / UEFI 工具 |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,051** | 工程技能 / Agent Skills |
+| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+909** | 网页感知 / 数据基础设施 |
+| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+884** | 游戏生成 / Agent Skills |
+| 6 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+869** | 安全攻防 / 自主渗透测试 |
+| 7 | [stablyai/orca](https://github.com/stablyai/orca) | **+713** | Agent 工作台 / 舰队编排 |
+| 8 | [soxoj/maigret](https://github.com/soxoj/maigret) | **+684** | OSINT / 用户名调查 |
+| 9 | [fursonek/smooth](https://github.com/fursonek/smooth) | **+627** | 桌面外壳 / Windows 11 |
+| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+614** | 文档解析 / 数据摄取 |
 
-> 当日新增为 2027-01-01 16:00（北京时间）快照；7 个项目不少于 300 星，3 个按规则补齐。逐个拆解见[完整日报](./2027/01/2027-01-01.md)。
+> 当日新增为 2027-01-02 全站日榜快照（多镜像一致）；10 个项目全部不少于 300 星，无补齐。逐个拆解见[完整日报](./2027/01/2027-01-02.md)。
 
 <a id="inside"></a>
 
@@ -110,7 +110,7 @@
 
 | 月份 | 期数 | 浏览 |
 | --- | :---: | :---: |
-| 2027 年 1 月 | 1 篇 | [进入 →](./2027/01/) |
+| 2027 年 1 月 | 2 篇 | [进入 →](./2027/01/) |
 | 2026 年 12 月 | 31 篇 | [进入 →](./2026/12/) |
 | 2026 年 11 月 | 30 篇 | [进入 →](./2026/11/) |
 | 2026 年 10 月 | 30 篇 | [进入 →](./2026/10/) |

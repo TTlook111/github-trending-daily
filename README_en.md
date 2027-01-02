@@ -20,7 +20,7 @@
   <a href="https://github.com/TTlook111/github-trending-daily/commits/main"><img src="https://img.shields.io/github/last-commit/TTlook111/github-trending-daily?style=flat-square&color=8a8a8a" alt="Last commit" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT License" /></a>
 </p>
-<p align="center"><sub><strong>137 issues</strong> &nbsp;·&nbsp; August 2026–January 2027 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
+<p align="center"><sub><strong>138 issues</strong> &nbsp;·&nbsp; August 2026–January 2027 &nbsp;·&nbsp; 10 projects each &nbsp;·&nbsp; Human + AI collaboration &nbsp;·&nbsp; <a href="./LICENSE">MIT</a></sub></p>
 
 
 ---
@@ -30,28 +30,28 @@
 ## 📌 Latest Report
 
 <!-- Maintenance: update the link and all four fields below with each new issue, in both READMEs. -->
-### 👉 [2027-01-01 · Perception and Boundaries](./2027/01/2027-01-01.md)
+### 👉 [2027-01-02 · Foundations and Fleets](./2027/01/2027-01-02.md)
 
-> 📅 **2027-01-01** &nbsp;·&nbsp; 🧩 **Perception and Boundaries** &nbsp;·&nbsp; 📦 **10 projects**
+> 📅 **2027-01-02** &nbsp;·&nbsp; 🧩 **Foundations and Fleets** &nbsp;·&nbsp; 📦 **10 projects**
 >
-> 🗺️ **Coverage**: Hardware Unlocking & Agent Skills · Web/Document Perception Infrastructure · Multimodal Models & Security
+> 🗺️ **Coverage**: Agent-Native Language & Skills · Perception/Document Infrastructure · Security & Desktop Shell
 
 #### 🔥 This Issue's Top 10
 
 | # | Project | Daily gain | Focus |
 | :---: | --- | ---: | --- |
-| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | **+1,774** | Hardware unlock / UEFI tool |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,489** | Engineering skills / Agent Skills |
-| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+1,260** | Game generation / Agent Skills |
-| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+1,189** | Web perception / data infrastructure |
-| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+968** | Document parsing / data ingestion |
-| 6 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | **+376** | Agent framework / long-horizon orchestration |
-| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | **+318** | Video generation / creative tool |
-| 8 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | **+213** | Multimodal model / full-duplex interaction |
-| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | **+207** | Security / AI pentesting |
-| 10 | [soxoj/maigret](https://github.com/soxoj/maigret) | **+152** | OSINT / username investigation |
+| 1 | [anomalyco/blood](https://github.com/anomalyco/blood) | **+1,571** | Programming language / agent-native toolchain |
+| 2 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | **+1,564** | Hardware unlock / UEFI tool |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,051** | Engineering skills / Agent Skills |
+| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+909** | Web perception / data infrastructure |
+| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+884** | Game generation / Agent Skills |
+| 6 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+869** | Security / autonomous pentesting |
+| 7 | [stablyai/orca](https://github.com/stablyai/orca) | **+713** | Agent workspace / fleet orchestration |
+| 8 | [soxoj/maigret](https://github.com/soxoj/maigret) | **+684** | OSINT / username investigation |
+| 9 | [fursonek/smooth](https://github.com/fursonek/smooth) | **+627** | Desktop shell / Windows 11 |
+| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+614** | Document parsing / data ingestion |
 
-> Daily gains are the 2027-01-01 16:00 (Beijing time) snapshot; 7 projects gained at least 300 stars and 3 were filled in by rule. Full breakdowns in the [complete report](./2027/01/2027-01-01.md) (Chinese).
+> Daily gains are the 2027-01-02 trending snapshot (consistent across mirrors); all 10 projects gained at least 300 stars, with no fill-ins. Full breakdowns in the [complete report](./2027/01/2027-01-02.md) (Chinese).
 
 <a id="inside"></a>
 
@@ -110,7 +110,7 @@ Organized by `year/month`, all preserved for browsing.
 
 | Month | Issues | Browse |
 | --- | :---: | :---: |
-| January 2027 | 1 | [Enter →](./2027/01/) |
+| January 2027 | 2 | [Enter →](./2027/01/) |
 | December 2026 | 31 | [Enter →](./2026/12/) |
 | November 2026 | 30 | [Enter →](./2026/11/) |
 | October 2026 | 30 | [Enter →](./2026/10/) |
